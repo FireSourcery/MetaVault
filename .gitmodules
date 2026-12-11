@@ -1,0 +1,4 @@
+[submodule "Meta"]
+	path = Meta
+	url = https://github.com/FireSourcery/Vault-Meta.git
+	branch = main

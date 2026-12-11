@@ -1,0 +1,12 @@
+# This machine's own files: its paths, and a guide kept out of the vault's history
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Obsidian's state on each machine
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+
+# Obsidian plugin code is downloaded from obsidian-plugins.json; only each plugin's settings are kept
+.obsidian/plugins/*/*
+!.obsidian/plugins/*/data.json
