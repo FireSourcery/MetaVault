@@ -5,6 +5,7 @@ A starter for a modular Obsidian vault: the files a new vault begins with, and [
 | To | Run in the vault folder |
 |---|---|
 | Start a vault | `git clone --recurse-submodules https://github.com/FireSourcery/MetaVault.git MyVault` |
+| Fetch Meta, if the clone left `Meta/` empty | `git submodule update --init` |
 | Install the Obsidian plugins | `python -I Meta/vault-plugin/scripts/plugin_manifest.py install .` |
 | Turn on Claude's vault plugin | `claude plugin marketplace add ./Meta --scope local` |
 | Make the history yours | `git remote remove origin`, then add your own remote |
@@ -23,6 +24,10 @@ A starter for a modular Obsidian vault: the files a new vault begins with, and [
 1. Clone MetaVault with its submodule, under the name you want for your vault:
    ```
    git clone --recurse-submodules https://github.com/FireSourcery/MetaVault.git MyVault
+   ```
+   Cloned without `--recurse-submodules`, `Meta/` is an empty folder. Fetch it, at the commit MetaVault records, from inside the vault folder:
+   ```
+   git submodule update --init
    ```
 2. Open the folder as a vault in Obsidian.
 3. Install the community plugins that `obsidian-plugins.json` lists, each at its recorded version. It needs Python 3; Obsidian works without the plugins, minus what they add.
