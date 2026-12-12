@@ -2,6 +2,8 @@
 
 A starter for a modular Obsidian vault: the files a new vault begins with, and [Meta](https://github.com/FireSourcery/Vault-Meta), the shared core, as a submodule.
 
+**What a modular vault is, and why it's built this way: [Modular brain](https://firesourcery.github.io/MetaVault/).**
+
 | To | Run in the vault folder |
 |---|---|
 | Start a vault | `git clone --recurse-submodules https://github.com/FireSourcery/MetaVault.git MyVault` |
@@ -19,6 +21,7 @@ A starter for a modular Obsidian vault: the files a new vault begins with, and [
 | `.obsidian/` | Obsidian's settings a new vault starts with: each plugin's settings, no plugin code. Yours to change |
 | `obsidian-plugins.json` | The community plugins turned on in `.obsidian/`, each with its version and GitHub repo |
 | `.claude/settings.json` | Turns on the vault plugin. This machine's paths go in `.claude/settings.local.json`, which git ignores |
+| `index.html`, `.nojekyll` | The article on the design, which GitHub Pages publishes as this repository's site. Your vault doesn't need them: delete them once read |
 
 ## Start a vault
 1. Clone MetaVault with its submodule, under the name you want for your vault:
